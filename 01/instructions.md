@@ -19,7 +19,7 @@ Unfortunately, although there was clearly a careful inventory management system 
 You approach a group of Elves searching for the contraptions, gizmos, and apparatuses. They have had no luck searching through the hundreds of crates, but one of the Elves seems to recall that they used to have a lot of apparatuses and gizmos and contraptions.
 
 Maybe there's a faster way to find what they're looking for: identify the three most common IDs in the list. For example:
-
+```
 57
 57
 55
@@ -41,7 +41,7 @@ Maybe there's a faster way to find what they're looking for: identify the three 
 43
 43
 76
+```
 In this list, the three most common IDs are 76, 57, and 43. Surely, these are the IDs for the gizmos, contraptions, and apparatuses! (Multiplying these IDs together gives 186276.)
 
 Analyze your list of IDs. What do you get if you multiply together the three IDs which appear most often?
-
